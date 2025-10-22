@@ -1,3 +1,9 @@
+# 🧭 DVEA Versioning Policy
+
+DVEA uses a simplified **MAJOR.MINOR** versioning scheme for clarity and ease of use.
+
+## 📦 Format
+
 
 | Segment | Meaning | Example |
 |----------|----------|----------|
